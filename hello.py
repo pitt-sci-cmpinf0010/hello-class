@@ -2,5 +2,5 @@ import getpass
 
 usr = getpass.getuser()
 
-print("Hello, " + usr + ".")
-print("Thanks for cloning my repo!")
+print("HI, ")
+print("My name is " + {usr} + " and I changed your repo!")
